@@ -1,0 +1,10 @@
+include:
+- component: $CI_SERVER_FQDN/mathworks/components/matlab/build@~latest
+  inputs:
+    build_options: -outputCache
+
+build:
+  cache:
+    key: one-key-to-rule-them-all
+    paths:
+      - .buildtool/
